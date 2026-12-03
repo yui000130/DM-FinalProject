@@ -1,0 +1,36 @@
+RQ3 執行紀錄
+開始時間：2026-12-03 15:52:58
+結束時間：2026-12-03 15:53:45
+耗時：47.0 秒
+主要分析資料：data/processed/integrated_dataset_complete.csv（6,090 列）
+缺值摘要資料：data/processed/integrated_dataset.csv（6,205 列）
+空品站數：17；氣象站數：16
+(aq_station_id, date) 重複數：0
+bootstrap 次數：1000；random_state：42
+RUN_LAG：True
+中文字型：可用
+套件版本：pandas 3.1.1、numpy 2.5.3、scipy 1.18.1、matplotlib 3.11.2
+
+輸出檔案（相對於 outputs/）：
+  [步驟 1] tables/rq3/table_1_descriptive.csv
+  [步驟 1] tables/rq3/table_1c_zero_rain.csv
+  [步驟 1] tables/rq3/table_1b_missing.csv
+  [步驟 1] figures/rq3/fig_1_distributions.png
+  [步驟 2] tables/rq3/table_2_correlation.csv
+  [步驟 2] figures/rq3/fig_2a_corr_heatmap_overall.png
+  [步驟 2] figures/rq3/fig_2b_corr_by_season.png
+  [步驟 2] figures/rq3/fig_2c_corr_by_region.png
+  [步驟 3] tables/rq3/table_3_station_correlation.csv
+  [步驟 3] tables/rq3/table_3b_station_consistency.csv
+  [步驟 3] figures/rq3/fig_3_station_correlation.png
+  [步驟 4] tables/rq3/table_4a_thresholds.csv
+  [步驟 4] tables/rq3/table_4b_group_summary.csv
+  [步驟 4] tables/rq3/table_4c_group_tests.csv
+  [步驟 4] tables/rq3/table_4d_posthoc.csv
+  [步驟 4] figures/rq3/fig_4_boxplots.png
+  [步驟 4] figures/rq3/fig_4b_boxplots_by_season.png
+  [步驟 5] figures/rq3/fig_5_scatter_wind_speed.png
+  [步驟 5] figures/rq3/fig_5_scatter_rainfall.png
+  [步驟 6] tables/rq3/table_6_lag_correlation.csv
+  [摘要] tables/rq3/rq3_summary.md
+  [紀錄] tables/rq3/rq3_run_log.txt

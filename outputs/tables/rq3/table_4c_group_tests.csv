@@ -1,0 +1,21 @@
+﻿scope,variable,test,statistic,p,p_fdr,effect_size,effect_label,n,groups_used,note
+全體,temperature,Kruskal–Wallis H,380.375,2.52741e-83,1.68494e-82,0.0624692,ε²：中,6090,低/中/高,
+全體,humidity,Kruskal–Wallis H,155.254,1.93641e-34,4.30313e-34,0.0254975,ε²：小,6090,低/中/高,
+全體,rainfall,Mann–Whitney U,2.81601e+06,1.54534e-88,1.54534e-87,-0.313753,rank-biserial r：中,6090,無雨/有雨,
+全體,wind_speed,Kruskal–Wallis H,801.656,8.36718e-175,1.67344e-173,0.131656,ε²：中,6090,低/中/高,
+春,temperature,Kruskal–Wallis H,87.2739,1.11868e-19,1.72105e-19,0.0565246,ε²：小,1545,低/中/高,
+春,humidity,Kruskal–Wallis H,176.454,4.82396e-39,1.20599e-38,0.114284,ε²：中,1545,低/中/高,
+春,rainfall,Mann–Whitney U,161579,2.19072e-34,4.38144e-34,-0.383435,rank-biserial r：中,1545,無雨/有雨,
+春,wind_speed,Kruskal–Wallis H,217.078,7.28035e-48,2.0801e-47,0.140594,ε²：大,1545,低/中/高,
+夏,temperature,Mann–Whitney U（僅 2 組有資料）,280568,1.14643e-15,1.63776e-15,0.271287,rank-biserial r：小,1518,中/高,空組：低
+夏,humidity,Kruskal–Wallis H,12.2922,0.00214181,0.00237979,0.00810297,ε²：可忽略,1518,低/中/高,
+夏,rainfall,Mann–Whitney U,222589,7.22836e-14,9.63782e-14,-0.222532,rank-biserial r：小,1518,無雨/有雨,
+夏,wind_speed,Kruskal–Wallis H,266.419,1.4054e-58,4.68467e-58,0.175622,ε²：大,1518,低/中/高,
+秋,temperature,Kruskal–Wallis H,112.771,3.25081e-25,5.91057e-25,0.0736106,ε²：中,1533,低/中/高,
+秋,humidity,Kruskal–Wallis H,43.564,3.46894e-10,4.33618e-10,0.028436,ε²：小,1533,低/中/高,
+秋,rainfall,Mann–Whitney U,164477,1.45848e-20,2.43081e-20,-0.305442,rank-biserial r：中,1533,無雨/有雨,
+秋,wind_speed,Kruskal–Wallis H,282.415,4.72414e-62,1.88966e-61,0.184344,ε²：大,1533,低/中/高,
+冬,temperature,Mann–Whitney U（僅 2 組有資料）,95667.5,0.663063,0.663063,0.0224819,rank-biserial r：可忽略,1494,低/中,空組：高
+冬,humidity,Kruskal–Wallis H,9.20105,0.0100466,0.0105753,0.00616279,ε²：可忽略,1494,低/中/高,
+冬,rainfall,Mann–Whitney U,169677,5.60095e-09,6.58935e-09,-0.199737,rank-biserial r：小,1494,無雨/有雨,
+冬,wind_speed,Kruskal–Wallis H,313.025,1.06556e-68,5.32778e-68,0.209661,ε²：大,1494,低/中/高,

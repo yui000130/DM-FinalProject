@@ -1,0 +1,5 @@
+﻿variable,label,n_stations,n_positive,n_negative,rho_median,rho_min,rho_max,n_sig_positive_fdr,n_sig_negative_fdr
+temperature,溫度（°C）,17,0,17,-0.226702,-0.679861,-0.0827252,0,15
+humidity,相對濕度（%）,17,0,17,-0.187205,-0.325785,-0.0679776,0,15
+rainfall,雨量（mm）,17,0,17,-0.235948,-0.49557,-0.132985,0,17
+wind_speed,風速（m/s）,17,1,16,-0.341729,-0.454065,0.245416,1,14

@@ -1,0 +1,8 @@
+﻿variable,rule,cut_index,quantile,threshold,definition
+rainfall,zero,1,,0,無雨：rainfall == 0；有雨：rainfall > 0
+wind_speed,quantile,1,0.333333,1.2,低：x ≤ 切點1；中：切點1 < x ≤ 切點2；高：x > 切點2
+wind_speed,quantile,2,0.666667,2,低：x ≤ 切點1；中：切點1 < x ≤ 切點2；高：x > 切點2
+humidity,quantile,1,0.333333,73,低：x ≤ 切點1；中：切點1 < x ≤ 切點2；高：x > 切點2
+humidity,quantile,2,0.666667,80,低：x ≤ 切點1；中：切點1 < x ≤ 切點2；高：x > 切點2
+temperature,quantile,1,0.333333,21.3,低：x ≤ 切點1；中：切點1 < x ≤ 切點2；高：x > 切點2
+temperature,quantile,2,0.666667,28,低：x ≤ 切點1；中：切點1 < x ≤ 切點2；高：x > 切點2
